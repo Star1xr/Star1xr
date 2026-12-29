@@ -1,14 +1,15 @@
-![star1xr — Rust & open-source software](./profile-banner.svg)
+![star1xr — Rust, C++ & open-source software](./profile-banner.svg)
 
 ## About
 
-Independent developer preparing to build and release Rust libraries and open-source software.
+Independent developer preparing to build and release Rust libraries, C++ projects and open-source software.
 
 ## Focus
 
 | Area | Direction |
 | --- | --- |
 | Rust | Systems programming and reusable libraries |
+| C++ | Native and systems development |
 | Open source | Source code, documentation and public releases |
 | Tools | Git · VS Code · Bash |
 
