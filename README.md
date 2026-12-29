@@ -1,15 +1,19 @@
+![star1xr — Rust & open-source software](./profile-banner.svg)
 
+## About
 
-# ABOUT ME
+Independent developer preparing to build and release Rust libraries and open-source software.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=WELCOME%20TO&desc=STAR1XR'S%20GITHUB%20&animation=fadeIn&reversal=false&fontAlign=50&fontAlignY=24&descAlignY=47"/>
+## Focus
 
-<h2>FAVOURITE TOOLS</h2>
-Favourite tools that i use
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="bash" width="45" height="45"/>
+| Area | Direction |
+| --- | --- |
+| Rust | Systems programming and reusable libraries |
+| Open source | Source code, documentation and public releases |
+| Tools | Git · VS Code · Bash |
 
-**CODING STRAIGHT SH*T UNTIL THE END**
+## Projects
 
+New open-source projects will appear here as they become available.
+
+[Browse repositories](https://github.com/Star1xr?tab=repositories)
