@@ -1,6 +1,8 @@
 [![star1xr — Rust, C++ & open-source software](./profile-banner.svg)](https://star1xr.github.io/)
 
-[![star1xr.github.io — open website](./website-button-wide.svg)](https://star1xr.github.io/)
+<p align="center">
+  <a href="https://star1xr.github.io/"><img src="./website-button-full.svg" width="100%" alt="star1xr.github.io — open website" /></a>
+</p>
 
 ## About
 
