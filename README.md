@@ -15,7 +15,7 @@ Independent developer building C++ projects, with a growing focus on Rust librar
 | Rust | Systems programming and reusable libraries |
 | C++ | Native and systems development |
 | Open source | Source code, documentation and public releases |
-| Tools | Git · VS Code · Bash |
+| Tools | Git · Cargo · CMake · GitHub Actions |
 
 ## Projects
 
