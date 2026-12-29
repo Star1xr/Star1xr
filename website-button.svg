@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="292" height="38" viewBox="0 0 292 38" role="img" aria-label="Open star1xr.github.io">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="54" viewBox="0 0 580 54" role="img" aria-label="Open star1xr.github.io">
 <title>star1xr.github.io</title>
-<rect width="292" height="38" fill="#204d38"/>
-<path d="M0 0H292V38H0Z" fill="none" stroke="#75887b" stroke-width="2"/>
-<path d="M238 1V37" stroke="#75887b"/>
-<rect x="12" y="16" width="6" height="6" fill="#bd413a"/>
-<text x="27" y="25" fill="#e0e3dc" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="19" letter-spacing="-.45">star1xr.github.io</text>
-<path d="M252 28L274 10M258 10H274V25" fill="none" stroke="#e0e3dc" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect width="580" height="54" fill="#204d38"/>
+<path d="M1 1H579V53H1Z" fill="none" stroke="#75887b" stroke-width="1.5"/>
+<path d="M526 1V53" stroke="#75887b"/>
+<rect x="17" y="24" width="6" height="6" fill="#bd413a"/>
+<text x="290" y="34" text-anchor="middle" fill="#e0e3dc" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="22" letter-spacing="-.5">star1xr.github.io</text>
+<path d="M540 38L564 14M545 14H564V33" fill="none" stroke="#e0e3dc" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/>
 </svg>
