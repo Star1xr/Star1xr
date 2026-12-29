@@ -1,4 +1,6 @@
-![star1xr — Rust, C++ & open-source software](./profile-banner.svg)
+[![star1xr — Rust, C++ & open-source software](./profile-banner.svg)](https://star1xr.github.io/)
+
+## [star1xr.github.io ↗](https://star1xr.github.io/)
 
 ## About
 
@@ -18,4 +20,3 @@ Independent developer building C++ projects, with a growing focus on Rust librar
 Explore my repositories for current projects. More open-source releases will appear here over time.
 
 [Browse repositories](https://github.com/Star1xr?tab=repositories)
- · [star1xr.github.io](https://star1xr.github.io/)
