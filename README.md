@@ -2,7 +2,7 @@
 
 ## About
 
-Independent developer preparing to build and release Rust libraries, C++ projects and open-source software.
+Independent developer building C++ projects, with a growing focus on Rust libraries and open-source software.
 
 ## Focus
 
@@ -15,6 +15,6 @@ Independent developer preparing to build and release Rust libraries, C++ project
 
 ## Projects
 
-New open-source projects will appear here as they become available.
+Explore my repositories for current projects. More open-source releases will appear here over time.
 
 [Browse repositories](https://github.com/Star1xr?tab=repositories)
