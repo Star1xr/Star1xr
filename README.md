@@ -2,7 +2,7 @@
 
 <!-- seasonal-new-year:start -->
 <p align="center">
-  <a href="https://star1xr.github.io/"><img src="./website-button-new-year.svg" width="100%" alt="Happy New Year — star1xr.github.io — open website" /></a>
+  <a href="https://star1xr.github.io/"><img src="./website-button-new-year-v2.svg" width="100%" alt="Happy New Year — star1xr.github.io — open website" /></a>
 </p>
 <!-- seasonal-new-year:end -->
 
