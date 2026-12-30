@@ -6,21 +6,12 @@
 </p>
 <!-- seasonal-new-year:end -->
 
-## About
+I write native software in C++ and Rust. Lately I've been spending more time on developer tools written in Rust.
 
-Independent developer building C++ projects, with a growing focus on Rust libraries and open-source software.
+## What I'm working on
 
-## Focus
+[Rootline](https://github.com/Star1xr/rootline) is my current project. It's a CLI for inspecting repositories and checking which build tools are installed. It runs locally without an AI service and is available on npm, including for Termux.
 
-| Area | Direction |
-| --- | --- |
-| Rust | Systems programming and reusable libraries |
-| C++ | Native and systems development |
-| Open source | Source code, documentation and public releases |
-| Tools | Git · Cargo · CMake · GitHub Actions |
+I use Git, Cargo, CMake and GitHub Actions across my projects.
 
-## Projects
-
-Explore my repositories for current projects. More open-source releases will appear here over time.
-
-[Browse repositories](https://github.com/Star1xr?tab=repositories)
+[Browse my repositories](https://github.com/Star1xr?tab=repositories)
