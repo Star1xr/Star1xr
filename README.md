@@ -1,5 +1,9 @@
 [![star1xr — Rust, C++ & open-source software](./profile-banner.svg)](https://star1xr.github.io/)
 
+<!-- seasonal-new-year:start -->
+[![Happy New Year — a seasonal greeting](./new-year-banner.svg)](https://star1xr.github.io/)
+<!-- seasonal-new-year:end -->
+
 <p align="center">
   <a href="https://star1xr.github.io/"><img src="./website-button-full.svg" width="100%" alt="star1xr.github.io — open website" /></a>
 </p>
