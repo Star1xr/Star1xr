@@ -6,11 +6,7 @@
 </p>
 <!-- seasonal-new-year:end -->
 
-I write native software in C++ and Rust. Lately I've been spending more time on developer tools written in Rust.
-
-## What I'm working on
-
-[Rootline](https://github.com/Star1xr/rootline) is my current project. It's a CLI for inspecting repositories and checking which build tools are installed. It runs locally without an AI service and is available on npm, including for Termux.
+I write native software in C++ and Rust, including developer tools and libraries.
 
 I use Git, Cargo, CMake and GitHub Actions across my projects.
 
